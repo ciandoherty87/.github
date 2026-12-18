@@ -1,1 +1,1 @@
-# LAISH.github
+# .github
