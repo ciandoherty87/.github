@@ -1,0 +1,36 @@
+name: Project
+description: A pod deliverable or backlog idea.
+title: "[Project] "
+type: Project
+projects: ["laish/1"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What gap does this project address, and why does it matter?
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What will the project produce, and how?
+    validations:
+      required: true
+  - type: textarea
+    id: success
+    attributes:
+      label: Success criteria
+      description: How will we know it's done? Use measurable criteria where possible.
+    validations:
+      required: true
+  - type: input
+    id: output
+    attributes:
+      label: Output
+      description: The public output, such as a report, dataset, blog post or event.
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies and risks
